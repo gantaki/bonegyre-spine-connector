@@ -2,15 +2,15 @@
 
 Export from [BoneGyre](https://bonegyre.app) — the effect opens in Spine.
 
-The connector is a small app that watches the folder BoneGyre exports
-into and, on every export, uses the Spine editor's own command line to build
-a `.spine` project from the exported skeleton and `images/`, then opens it.
+The connector is a small app in your tray. BoneGyre sends each export to it
+— over this computer's loopback address, so there is no folder to pick —
+and the connector uses the Spine editor's own command line to build a
+`.spine` project from the exported skeleton and `images/`, then opens it.
 It runs the Spine you already have installed and licensed; nothing is
-bundled, nothing talks over the network.
+bundled, nothing goes over the internet.
 
 Opening exports in Spine comes with BoneGyre's **Solo and Studio** plans
-([pricing](https://bonegyre.app/#pricing)). On Free, BoneGyre still writes
-every export into the folder — you import it in Spine yourself.
+([pricing](https://bonegyre.app/#pricing)).
 
 ## Setup
 
@@ -35,19 +35,30 @@ every export into the folder — you import it in Spine yourself.
      exports land there.
 
 2. **Open it.** A small window shows the Spine it found (*Spine 4.3.26*
-   under its name) and the folder it watches, `Documents/BoneGyre Exports`
-   (created for you). Close the window — the connector stays in the tray.
-   To keep it there after a reboot, turn on *Start with the system* behind
-   the gear.
+   under its name) and whether BoneGyre is connected. Close the window —
+   the connector stays in the tray. To keep it there after a reboot, turn
+   on *Start with the system* behind the gear.
 
-3. **In BoneGyre:** Export → Output → **Send to: Spine** → choose
-   `Documents/BoneGyre Exports`. The panel now says *Connector running*.
-   The folder is remembered on your account, for every project.
+3. **In BoneGyre:** Export → Send to → **Spine** (or the timeline's
+   **Open in Spine**) opens **Connect Spine**, which notices the running
+   connector by itself. Chrome asks once whether BoneGyre may *access other
+   apps and services on this device* — choose **Allow**. Firefox asks
+   nothing. In **Safari**, which can't reach apps on your computer, exports
+   download as a `.bgspine` file: open it from Safari's downloads and the
+   connector takes it to Spine. (A BoneGyre that asks for a folder instead:
+   pick the one the connector's window names, `Documents/BoneGyre Exports`.)
 
 4. **Press Open in Spine** — the export button says what the click will do —
    or the timeline's **Open in Spine**. A few seconds later Spine opens with
    the project; the tray icon pulses while it is on its way. Export again
    after every change; the project is rebuilt and reopened.
+
+## Updates
+
+From 0.2.0 the connector keeps itself up to date: it checks this page's
+latest release now and then and installs a newer one while nothing is on its
+way to Spine (Linux `.deb`: reinstall to update). Each update is signed and
+checked before it runs.
 
 ## Merge into your own project
 
