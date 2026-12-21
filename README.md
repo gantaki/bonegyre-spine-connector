@@ -1,29 +1,23 @@
 # BoneGyre Connector for Spine
 
-Export from [BoneGyre](https://bonegyre.app) — the effect opens in Spine.
-
-The connector is a small app in your tray. BoneGyre sends each export to it
-— over this computer's loopback address, so there is no folder to pick —
-and the connector uses the Spine editor's own command line to build a
-`.spine` project from the exported skeleton and `images/`, then opens it.
-It runs the Spine you already have installed and licensed; nothing is
-bundled. Editor exports stay on this computer. Connecting an agent is optional.
+Open effects in the licensed copy of Spine on your computer. [Download BoneGyre Connector](https://bonegyre.app/connector) for Windows, macOS or Linux. Opening effects in Spine comes with [Solo and Studio](https://bonegyre.app/#pricing).
 
 ## Open in Spine from chat
 
-1. In BoneGyre Connector 0.3 or later, choose **Get code** under **Open in Spine from chat**.
-2. Sign in on bonegyre.app with the account your agent uses. Create a one-time code and paste it into **Link** in the connector. Never paste a code someone else gives you or share yours in chat.
-3. Keep the connector running. Ask your agent to open the effect in Spine. The connector builds a new project under **Agent** in the export folder. Turn off **Open after import** to save only.
+1. [Connect your agent](https://bonegyre.app/ai/agents) and activate Spine on your computer. In BoneGyre Connector 0.3 or later, choose **Get code** under **Open in Spine from chat**.
+2. [Sign in with the account your agent uses](https://bonegyre.app/ai/agents?spine=1) and click **Create one-time code**. This disconnects any previous computer. Within five minutes, paste the code into **One-time code** in the connector and click **Link**. Never share your code or use one someone sends you.
+3. Keep the connector running. You can close the browser. Ask your agent to open the effect in Spine and return the project with its images. Keep **Open in Spine after import** on for automatic opening. Turn it off to save without launching Spine.
 
-The connector downloads a temporary export and sends back only the new project for a private 30-minute download. Keep the ZIP to retain the images. The agent cannot open your registered projects through this channel. When offline, open the **.bgspine** attachment yourself. To stop, choose **Disconnect** or [revoke the link](https://bonegyre.app/ai/agents?spine=1). The link expires after 90 days.
+Each request creates a new project under **Agent** in your export folder. The connector sends only the newly created project back. Download the ZIP within 30 minutes to keep the project and its images together. The separate `.spine` needs the `images` folder beside it.
 
-Opening exports in Spine comes with BoneGyre's **Solo and Studio** plans
-([pricing](https://bonegyre.app/#pricing)).
+If the connector is offline, download the `.bgspine` attachment and double-click it on a computer with the connector and Spine installed. Keep the extension. If an import is still running, check the **Agent** folder before opening a backup.
 
-## Setup
+The optional link applies to one computer for 90 days. Choose **Disconnect** in the connector or [revoke the link](https://bonegyre.app/ai/agents?spine=1). An agent cannot use this link to read or modify your existing projects. You can still use the desktop app with the BoneGyre editor without linking your account.
+
+## Install and use with the editor
 
 1. **Install** the app for your system from the
-   [latest release](../../releases/latest):
+   [latest release](https://github.com/gantaki/bonegyre-spine-connector/releases/latest):
 
    | System | File |
    |---|---|
@@ -68,7 +62,7 @@ latest release now and then and installs a newer one while nothing is on its
 way to Spine (Linux `.deb`: reinstall to update). Each update is signed and
 checked before it runs.
 
-## Merge into your own project
+## Merge into your own project from the editor
 
 Instead of a separate project beside the export, the effect can land inside
 your `.spine` — merged into your skeleton, animations included:
@@ -117,7 +111,7 @@ connector re-reads the project whenever you save it.
 ## Requirements
 
 - Spine (Essential or Professional), launched and activated on this machine.
-- Chrome or Edge for BoneGyre's folder export.
+- For automatic opening from chat, a linked account and a running connector. For the editor, Chrome, Edge or Firefox can connect directly. Safari downloads an import package.
 
 ---
 
