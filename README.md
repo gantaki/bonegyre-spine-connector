@@ -7,7 +7,15 @@ The connector is a small app in your tray. BoneGyre sends each export to it
 and the connector uses the Spine editor's own command line to build a
 `.spine` project from the exported skeleton and `images/`, then opens it.
 It runs the Spine you already have installed and licensed; nothing is
-bundled, nothing goes over the internet.
+bundled. Editor exports stay on this computer. Connecting an agent is optional.
+
+## Open in Spine from chat
+
+1. In BoneGyre Connector 0.3 or later, choose **Get code** under **Open in Spine from chat**.
+2. Sign in on bonegyre.app with the account your agent uses. Create a one-time code and paste it into **Link** in the connector. Never paste a code someone else gives you or share yours in chat.
+3. Keep the connector running. Ask your agent to open the effect in Spine. The connector builds a new project under **Agent** in the export folder. Turn off **Open after import** to save only.
+
+The connector downloads a temporary export and sends back only the new project for a private 30-minute download. Keep the ZIP to retain the images. The agent cannot open your registered projects through this channel. When offline, open the **.bgspine** attachment yourself. To stop, choose **Disconnect** or [revoke the link](https://bonegyre.app/ai/agents?spine=1). The link expires after 90 days.
 
 Opening exports in Spine comes with BoneGyre's **Solo and Studio** plans
 ([pricing](https://bonegyre.app/#pricing)).
